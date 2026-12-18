@@ -10,7 +10,7 @@ From this `build` folder, run:
 python3 -m http.server 8080
 ```
 
-Open `http://localhost:8080`.
+Open `[Portfolio] (https://javaflocks.github.io/portfolio/)`.
 
 ## GitHub Pages
 
